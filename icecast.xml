@@ -13,16 +13,16 @@
     </limits>
 
     <authentication>
-        <source-password>cripta</source-password>
+        <source-password>19830809</source-password>
         <admin-user>admin</admin-user>
-        <admin-password>cripta</admin-password>
+        <admin-password>19830809</admin-password>
     </authentication>
 
     <hostname>localhost</hostname>
     <listen-socket>
         <port>8000</port>
         <port>8001</port>
-        <port>8090</port>
+        <port>8070</port>
         <bind-address>0.0.0.0</bind-address>
     </listen-socket>
 
@@ -43,14 +43,14 @@
 
     <mount>
         <mount-name>/auto</mount-name>
-        <password>cripta</password>
+        <password>19830809</password>
         <max-listeners>100</max-listeners>
         <public>1</public>
     </mount>
 
     <mount>
         <mount-name>/live</mount-name>
-        <password>cripta</password>
+        <password>19830809</password>
         <max-listeners>100</max-listeners>
         <public>1</public>
     </mount>

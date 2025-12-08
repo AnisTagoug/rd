@@ -20,7 +20,7 @@ RUN chmod +x /home/icecast/start.sh
 # 2) Changer la propriété des fichiers/dossiers (y compris start.sh)
 RUN chown -R icecast:icecast /home/icecast
 
-EXPOSE 8090
+EXPOSE 8070
 
 # 3) Passer à l’utilisateur icecast seulement APRES les opérations ci-dessus
 USER icecast
